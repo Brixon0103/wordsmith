@@ -1,12 +1,9 @@
 <?php
 use yii\helpers\Url;
+/* @var $this yii\web\View */
 
+$this->title = $item['title'];
 ?>
-<div class="col-lg-12">
-
-    <!-- Title -->
-    <h1 class="mt-4"><?=$item['title']; ?></h1>
-
     <!-- Author -->
     <p class="lead">
         Автор:
@@ -69,4 +66,3 @@ use yii\helpers\Url;
 
         </div>
     </div>
-</div>
