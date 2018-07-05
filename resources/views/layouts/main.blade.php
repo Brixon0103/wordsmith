@@ -12,34 +12,25 @@
 @include('includes.nav')
 <div class="container">
     <div class="row">
-    @yield('content')
-    <!-- Sidebar Widgets Column -->
+        <div class="col-md-8">
+            @include('includes.titile')
+            @yield('content')
+        </div>
         <div class="col-md-4">
-            <!-- Search Widget -->
-        {{ Widget::Search() }}
-        <!-- flag Widget -->
-        {{ Widget::Flag() }}
-            <!-- Categories Widget -->
-        {{ Widget::Categories() }}
-        <!-- Info administrator Widget -->
-        {{ Widget::Infoadministrator() }}
-        <!-- Side Widget -->
+            {{ Widget::Search() }}
+            {{ Widget::Flag() }}
+            {{ Widget::Categories() }}
+            {{ Widget::Infoadministrator() }}
             {{ Widget::Withsupport() }}
         </div>
     </div>
-    <!-- /.row -->
-
 </div>
-<!-- /.container -->
-<!-- Footer -->
 <footer class="py-5 bg-dark">
     <div class="container">
         <div class="text-center text-white">Пік Анаконди ©2016-{{ date('Y') }}. Всі права захищені.</div>
     </div>
 </footer>
-
 <script src="{{ asset('js/site.js') }}"></script>
 </body>
-
 </html>
 
