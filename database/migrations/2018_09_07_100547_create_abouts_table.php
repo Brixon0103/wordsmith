@@ -18,6 +18,8 @@ class CreateAboutsTable extends Migration
             $table->text('content_header');
             $table->text('text');
             $table->text('footer_about');
+            $table->unsignedInteger('seo_id');
+            $table->foreign('seo_id')->references('id')->on('seos');
             $table->timestamps();
         });
     }
