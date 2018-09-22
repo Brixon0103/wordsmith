@@ -24,7 +24,9 @@ class About extends FormRequest
     public function rules()
     {
         return [
-            'description' => 'required',
+            'content_header' => 'required',
+            'text' => 'required',
+            'footer_about' => 'required',
         ];
     }
 }
