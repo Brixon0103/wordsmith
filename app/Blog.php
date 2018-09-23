@@ -9,7 +9,7 @@ class Blog extends Model
     /**
      * @var array
      */
-    protected $fillable = ['content_header', 'paginate', 'seo_id'];
+    protected $fillable = ['content_header', 'seo_id'];
 
     /**
      * @return \Illuminate\Database\Eloquent\Relations\BelongsTo
