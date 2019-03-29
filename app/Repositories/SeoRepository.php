@@ -63,4 +63,38 @@ class SeoRepository implements RepositoryInterface
 	{
 		return $this->model->find($id)->delete();
 	}
+
+	/**
+	 * @return mixed
+	 */
+	public function getStatusAll()
+	{
+		$result = $this->model
+			->where('status', 1)
+			->get();
+
+		return $result;
+	}
+
+	/**
+	 * @param $paginate
+	 * @return mixed
+	 */
+	public function getSeoAdminAll($paginate)
+	{
+		$columns = [
+			'id',
+			'title',
+			'description',
+			'keyword',
+			'status',
+		];
+
+		$result = $this->model
+			->select($columns)
+			->orderBy('id', 'desc')
+			->paginate($paginate);
+
+		return $result;
+	}
 }
