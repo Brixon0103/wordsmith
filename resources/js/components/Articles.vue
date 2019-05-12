@@ -24,15 +24,12 @@
     </div>
 </template>
 <script>
-
     import Pagination from './Pagination';
 
     export default {
-
         components: {
             Pagination
         },
-
         data() {
             return {
                 articles: [],
@@ -62,4 +59,3 @@
         }
     }
 </script>
-
