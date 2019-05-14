@@ -48,7 +48,7 @@
                 type: String,
                 required: true
             },
-            postId: {
+            articleId: {
                 type: Number,
                 required: true
             }
@@ -71,13 +71,13 @@
         },
         methods: {
             fetchComments() {
-                axios.get("/api/v1/comments/" + this.postId).then(response => {
+                axios.get("/api/v1/comments/" + this.articleId).then(response => {
                     this.comments = response.data;
                 });
             },
             addComment() {
                 let body = this.$refs.body.value;
-                axios.post("/" + this.postId + "/comments", { body }).then(response => {
+                axios.post("/" + this.articleId + "/comments", { body }).then(response => {
                     this.comments.push({
                         user: {
                             name: this.userName
